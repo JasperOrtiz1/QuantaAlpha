@@ -367,3 +367,10 @@ bash start.sh
 
 
 </div>
+
+
+## Where To Ask
+- Confirmed bugs → Issues
+- Feature ideas, help and general discussion → Discussions
+## License
+[![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
